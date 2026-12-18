@@ -143,3 +143,7 @@ tests/                 pytest suite
 A daily lesson takes 4 API calls to generate plus a few grading calls. With Claude Sonnet 5.5 that
 is typically a few cents up to about USD 0.30 per day.
 The *Fortschritt* page shows an estimate of your usage.
+
+## License
+
+[MIT](LICENSE)
