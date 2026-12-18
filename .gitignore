@@ -1,0 +1,42 @@
+# --- Secrets -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Personal data (stays local, never committed) ------------------------
+# Lessons, SQLite database, recordings, logs and own interview content
+data/
+# Own profile (config/profile.yaml is the demo version)
+config/*.local.yaml
+# Local macOS launcher
+launcher/
+
+# --- Python --------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Generated files -----------------------------------------------------
+*.db
+*.sqlite3
+*.log
+*.wav
+*.mp3
+*.aiff
+
+# --- OS / editors --------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp

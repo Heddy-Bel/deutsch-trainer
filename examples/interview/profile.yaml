@@ -1,0 +1,34 @@
+# DEMO – fiktive Person. Fakten für die Interview-Seiten: die KI verwendet NUR diese
+# und erfindet nichts dazu.
+#
+# Eigene Inhalte: den ganzen Ordner examples/interview/ nach data/interview/ kopieren und
+# anpassen. data/interview/ wird nicht mit git geteilt und hat Vorrang vor den Beispielen.
+
+name: Alex Muster
+herkunft: in Genf aufgewachsen
+ausbildung:
+  - Master in Informatik, Beispiel-Universität
+wohnorte:
+  - seit 2017 in der Deutschschweiz
+
+erfahrung:
+  - firma: Muster Consulting AG
+    zeitraum: 2017–2021
+    punkte:
+      - Reporting und Dashboards für Versicherungskunden
+      - Datenmodelle für Schadensfälle
+  - firma: Fiktiv Logistik GmbH
+    zeitraum: seit 2021
+    rolle: Data Engineering Lead
+    punkte:
+      - Team von 4 Personen
+      - Datenplattform in der Cloud aufgebaut (Batch und Streaming)
+      - Self-Service-Reporting für das Lager-Team
+
+deutsch: "B1 zertifiziert, B2 in Arbeit"
+
+regeln:
+  - Nie fliessendes Deutsch behaupten.
+  - Keine internen Projektnamen nennen.
+  - Verfügbar ab 1. April (drei Monate Kündigungsfrist).
+  - Lohnvorstellung CHF 110'000–120'000 inklusive 13. Monatslohn.

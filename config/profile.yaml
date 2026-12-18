@@ -1,0 +1,38 @@
+# DEMO-Profil (fiktive Person) – wird in die Prompts eingefügt, damit Fragen und
+# Musterantworten zu einem Werdegang passen.
+#
+# Eigenes Profil: Datei kopieren nach config/profile.local.yaml und anpassen
+# (oder unter Einstellungen → Profil speichern). profile.local.yaml wird nicht mit git geteilt
+# und hat Vorrang vor dieser Datei.
+name: "Alex Muster"
+# Für Berufsbezeichnungen und Anrede in Fragen/Musterantworten:
+# "männlich" (Berater, Herr …), "weiblich" (Beraterin, Frau …) oder "neutral"
+anrede: "neutral"
+native_language: Französisch
+other_languages: [Englisch (fliessend), Deutsch (B1–B2)]
+location: Deutschschweiz
+goal: >-
+  Vorstellungsgespräche und berufliche Gespräche auf Deutsch auf C1-Niveau führen.
+
+education:
+  - Master in Informatik, Beispiel-Universität
+
+experience:
+  - company: Muster Consulting AG
+    period: 2017–2021
+    role: Data Analyst → Senior Data Analyst
+    highlights:
+      - Reporting und Dashboards für Versicherungskunden
+  - company: Fiktiv Logistik GmbH
+    period: 2021–heute
+    role: Data Engineering Lead
+    highlights:
+      - Team von 4 Personen
+      - Datenplattform in der Cloud aufgebaut
+
+target_roles:
+  - Data Engineering
+  - Data & AI Leadership
+
+# Weitere Details, die in Antworten vorkommen dürfen (Erfolge, Zahlen, Werte …)
+notes: ""

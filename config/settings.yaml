@@ -1,0 +1,42 @@
+# Allgemeine Einstellungen – auch über die Seite "Einstellungen" änderbar.
+llm:
+  model: claude-sonnet-5-5
+  effort_generation: medium   # low | medium | high | xhigh | max
+  effort_grading: low
+  max_tokens: 32000
+  # Serverseitiger Fallback bei Ablehnungen (nur für unterstützte Modelle aktiv)
+  use_fallbacks: true
+
+tts:
+  # alternate_days  : de-DE und de-CH abwechselnd pro Tag
+  # alternate_turns : beide Varianten im selben Dialog (Sprecher 1 de-DE, Sprecher 2 de-CH)
+  # de-DE | de-CH   : immer diese Variante
+  mode: alternate_days
+  rate: "-5%"
+  voices:
+    de-DE: {f: de-DE-KatjaNeural, m: de-DE-ConradNeural}
+    de-CH: {f: de-CH-LeniNeural, m: de-CH-JanNeural}
+
+stt:
+  whisper_model: small        # tiny | base | small | medium | large-v3
+  compute_type: int8
+  language: de
+
+ui:
+  english_notes: true
+
+# Dauer der Abschnitte in Minuten
+sections:
+  wiederholung: 10
+  wortschatz: 30
+  hoeren: 25
+  grammatik: 25
+  sprechen: 30
+
+# Vorstellungsgespräche (Seiten unter "Vorstellungsgespräche")
+interview:
+  say_voice: Anna          # macOS-Stimme für `say`
+  say_rate: 160            # Wörter pro Minute für `say` (normal ≈ 175)
+  words_per_minute: 120    # mein Sprechtempo – für die Schätzung der Antwortdauer
+  target_seconds: [45, 90] # Ziellänge einer Antwort
+  mock_minutes: 20         # Dauer des Probeinterviews

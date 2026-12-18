@@ -1,0 +1,11 @@
+# DEMO – fiktive Firma.
+name: Beispiel AG
+# Begriffe, die die Spracherkennung (Whisper) kennen soll – Eigennamen, Teams, Technik.
+begriffe:
+  - Beispiel AG
+  - Team Datenplattform
+  - BigQuery
+  - dbt
+  - Data Contract
+  - Muster Consulting
+  - Fiktiv Logistik

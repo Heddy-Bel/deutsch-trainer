@@ -1,0 +1,131 @@
+# DEMO-Fragenbank für die fiktive Firma „Beispiel AG“ – frei editierbar.
+#
+# Felder pro Frage:
+#   id            stabil lassen! Der Verlauf deiner Versuche hängt an der id.
+#   kategorie     Motivation | Technik | Führung | Modellierung | Organisatorisches | Rückfragen
+#   frage         die Frage des Interviewers (bei Rückfragen: die Frage, die DU stellst)
+#   aufgabe       nur Rückfragen: was du fragen willst (Vorderseite der Karte)
+#   typ           story = Erfahrungsfrage, Feedback prüft STAR (Situation, Aufgabe, Handlung, Ergebnis)
+#   stichworte    deine Antwort-Stichworte (optional)
+#   musterantwort deine Musterantwort
+#   status        Platzhalter | Entwurf | Fertig
+#
+# Text in [eckigen Klammern] musst du ergänzen.
+
+fragen:
+  # ------------------------------------------------------------ Motivation
+  - id: mot-01
+    kategorie: Motivation
+    frage: Erzähl kurz etwas über dich.
+    typ: normal
+    stichworte: "Genf → Informatik → Consulting → Logistik → jetzt Beispiel AG"
+    status: Entwurf
+    musterantwort: >-
+      Gern. Ich heisse Alex und bin in Genf aufgewachsen. Ich habe Informatik studiert.
+      Danach war ich vier Jahre bei Muster Consulting. Dort habe ich Reporting und Dashboards
+      für Versicherungen gebaut. Seit 2021 bin ich bei Fiktiv Logistik Data Engineering Lead.
+      Ich führe ein Team von vier Personen, und wir haben eine Datenplattform in der Cloud
+      aufgebaut. Mein Deutsch ist B1 zertifiziert, und an B2 arbeite ich gerade.
+  - id: mot-02
+    kategorie: Motivation
+    frage: Warum die Beispiel AG?
+    typ: normal
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+  - id: mot-03
+    kategorie: Motivation
+    frage: Wo siehst du dich in drei bis fünf Jahren?
+    typ: normal
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+
+  # ------------------------------------------------------------ Technik
+  - id: tech-01
+    kategorie: Technik
+    frage: Erzähl mir von der Datenplattform, die du aufgebaut hast.
+    typ: story
+    stichworte: "Ausgangslage – Ziel – Batch + Streaming – Self-Service – Ergebnis"
+    status: Entwurf
+    musterantwort: >-
+      Bei Fiktiv Logistik hatten wir keine zentrale Datenplattform. Meine Aufgabe war,
+      eine Plattform in der Cloud aufzubauen. Wir haben Batch- und Streaming-Daten
+      zusammengeführt und ein Self-Service-Reporting für das Lager-Team gebaut.
+      Das Ergebnis war [Ergebnis in Zahlen ergänzen].
+  - id: tech-02
+    kategorie: Technik
+    frage: Wie stellst du Datenqualität sicher?
+    typ: normal
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+  - id: tech-03
+    kategorie: Technik
+    frage: Was gehört in einen Data Contract?
+    typ: normal
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+
+  # ------------------------------------------------------------ Führung
+  - id: fue-01
+    kategorie: Führung
+    frage: Wie viele Leute hast du schon geführt?
+    typ: normal
+    stichworte: ""
+    status: Entwurf
+    musterantwort: >-
+      Bei Fiktiv Logistik führe ich heute ein Team von vier Personen.
+  - id: fue-02
+    kategorie: Führung
+    frage: Erzähl von einem Konflikt im Team.
+    typ: story
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+
+  # ------------------------------------------------------------ Modellierung
+  - id: mod-01
+    kategorie: Modellierung
+    frage: Wie würdest du Bestellungen und Retouren modellieren?
+    typ: normal
+    stichworte: ""
+    status: Platzhalter
+    musterantwort: ""
+
+  # ------------------------------------------------------------ Organisatorisches
+  - id: org-01
+    kategorie: Organisatorisches
+    frage: Ab wann könntest du starten?
+    typ: normal
+    stichworte: ""
+    status: Entwurf
+    musterantwort: >-
+      Ich habe drei Monate Kündigungsfrist. Ich könnte also am 1. April starten.
+  - id: org-02
+    kategorie: Organisatorisches
+    frage: Was sind deine Lohnvorstellungen?
+    typ: normal
+    stichworte: ""
+    status: Entwurf
+    musterantwort: >-
+      Meine Vorstellung liegt zwischen 110'000 und 120'000 Franken, inklusive 13. Monatslohn.
+
+  # ------------------------------------------------------------ Rückfragen (du fragst)
+  - id: rue-01
+    kategorie: Rückfragen
+    aufgabe: Frag, wie Erfolg in dieser Rolle nach sechs Monaten aussieht.
+    frage: Wie sieht Erfolg für diese Rolle nach sechs Monaten aus?
+    typ: normal
+    stichworte: ""
+    status: Fertig
+    musterantwort: Wie sieht Erfolg für diese Rolle nach sechs Monaten aus?
+  - id: rue-02
+    kategorie: Rückfragen
+    aufgabe: Frag, wie das Team heute aussieht und was die grösste Herausforderung ist.
+    frage: Wie sieht das Team heute aus, und was ist die grösste Herausforderung?
+    typ: normal
+    stichworte: ""
+    status: Fertig
+    musterantwort: Wie sieht das Team heute aus, und was ist die grösste Herausforderung?

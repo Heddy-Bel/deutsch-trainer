@@ -1,0 +1,19 @@
+# Grammatikprogression – eine pro Lektion, der Reihe nach.
+# Adaptive Regel: Taucht ein Thema im Fehlerprotokoll der letzten
+# `review_window` Lektionen mindestens `review_threshold` Mal auf,
+# wird es wiederholt, bevor es weitergeht.
+review_threshold: 3
+review_window: 5
+grammar:
+  - Verbposition (Inversion, Nebensätze)
+  - Relativsätze
+  - Konnektoren (zumal, wohingegen, infolgedessen …)
+  - Adjektivdeklination
+  - Passiv (inkl. Zustandspassiv)
+  - Konjunktiv II (Höflichkeit, Hypothesen)
+  - Nominalisierung / Nominalstil
+  - Präpositionen mit Genitiv
+  - Partizipialattribute
+  - Indirekte Rede (Konjunktiv I)
+  - n-Deklination
+  - Modalpartikeln im Gespräch
